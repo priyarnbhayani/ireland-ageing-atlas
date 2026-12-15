@@ -2,7 +2,7 @@
 
 **A joint AI ethics case study by Priya Bhayani and Anjali Singh**
 
-Our UCD project examined automated hiring through a case study of HireVue. The scenario below illustrates our design argument. It makes no claim about the current behaviour of any commercial product.
+Our UCD project examined automated hiring through a case study of HireVue. We used the following hypothetical example to explain our design decision. It does not describe the current behaviour of any commercial product.
 
 ## The decision
 

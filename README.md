@@ -2,7 +2,7 @@
 
 [Explore Priya Bhayani’s AI and research portfolio](portfolio/README.md) · [Browse four offline Python demos](portfolio/demos)
 
-How might population ageing affect different parts of Ireland by 2042? This interactive atlas compares regional population projections and dependency ratios under two migration scenarios.
+The Ireland Regional Ageing Atlas compares how the age structure of the population and dependency ratios could change across Irish regions by 2042 under two migration scenarios.
 
 ## Explore the dashboard
 
