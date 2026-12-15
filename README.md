@@ -1,5 +1,7 @@
 # Ireland Regional Ageing Atlas
 
+[Explore the live atlas](https://priyarnbhayani.github.io/ireland-ageing-atlas/)
+
 **How could the balance between older and working-age residents change across Ireland’s eight regions by 2042?** The Atlas compares high and moderate migration assumptions using the Central Statistics Office’s 2023–2042 regional population projections.
 
 **[Open the dashboard file](index.html)** · [Full desktop view](assets/desktop.png) · [Mobile view](assets/mobile.png) · [Methodology](docs/methodology.md) · [Data and attribution](data/README.md)

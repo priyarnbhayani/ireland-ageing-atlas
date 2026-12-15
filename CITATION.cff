@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it in your research."
+type: software
+title: "Ireland Regional Ageing Atlas"
+authors:
+  - family-names: Bhayani
+    given-names: Priya RN
+repository-code: "https://github.com/priyarnbhayani/ireland-ageing-atlas"
+url: "https://priyarnbhayani.github.io/ireland-ageing-atlas/"
