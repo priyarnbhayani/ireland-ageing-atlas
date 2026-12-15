@@ -8,7 +8,7 @@ __pycache__/
 *.pt
 *.pth
 *.joblib
-/data/
+/.preservation/
 /outputs/
 /exports/
 *.xls*

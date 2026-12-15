@@ -1,0 +1,3 @@
+# Preserve byte hashes of both CSV snapshots across platforms.
+data/*.csv -text
+assets/*.png binary
